@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Q3 Earnings Report: Modern Financial Insights</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/reveal.js@4.6.0/dist/reset.css">
+    <link rel="stylesheet" href="https://unpkg.com/reveal.js@4.6.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://unpkg.com/reveal.js@4.6.0/dist/theme/blood.css" id="theme">
+
+    <link rel="stylesheet" href="https://unpkg.com/reveal.js@4.6.0/plugin/highlight/monokai.css">
+
+    <style>
+        #contact-info {
+            position: fixed;
+            bottom: 10px;
+            left: 10px;
+            font-size: 0.6em; /* Smaller font size for the footer */
+            color: rgba(255, 255, 255, 0.5); /* Subtle color */
+            z-index: 999; /* Ensure it stays above slides */
+        }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+
+            <section>
+                <h2>Q3 Financial Earnings Report</h2>
+                <p>A Technical Consultant's Perspective on Modern Performance</p>
+                <br>
+                <small>Presented by: Your Name</small>
+                <aside class="notes">
+                    Welcome everyone. This presentation covers our Q3 performance and leverages modern presentation capabilities to enhance clarity and engagement.
+                </aside>
+            </section>
+
+            <section data-markdown>
+                <textarea data-template>
+                    ## 📊 Key Q3 Performance Indicators
+                    
+                    * **Revenue Growth:** Achieved an **18%** increase YoY.
+                    * **Cost Management:** Operating expenses reduced by **5%** through cloud migration.
+                    * **Digital Transformation:** * Deployed **AI-driven** fraud detection.
+                        * Launched a new mobile banking platform.
+                    
+                    ---
+                    
+                    ### Stakeholder Takeaway
+                    
+                    > Our focus on technology is directly translating into superior financial results and operational efficiency.
+                </textarea>
+                <aside class="notes">
+                    Highlight the 18% revenue growth and connect the 5% op-ex reduction directly to the cloud migration initiative—a key win for the technical team.
+                </aside>
+            </section>
+
+            <section>
+                <h2>📈 Revenue Breakdown: Drivers of Growth</h2>
+                <p class="fragment fade-in-then-out">Initial analysis suggested slow growth, but...</p>
+                <h3 class="fragment">1. Investment Banking: <span style="color: green;">+35%</span></h3>
+                <p class="fragment fade-in">Strong M&A advisory fees fueled this surge.</p>
+                <h3 class="fragment">2. Wealth Management: <span style="color: gold;">+12%</span></h3>
+                <p class="fragment fade-in">Successful rollout of personalized digital advisory tools.</p>
+                <p class="fragment highlight-red">The combined impact exceeded expectations.</p>
+                <aside class="notes">
+                    Use the fragments to build the narrative. Start by contrasting expectations with reality. Emphasize the Wealth Management driver as a technology success story.
+                </aside>
+            </section>
+
+            <section>
+                <h2>💻 Code Sample: Risk Calculation Logic</h2>
+                <p>Simplified Python logic for calculating **Value at Risk (VaR)**:</p>
+                <pre><code data-trim data-line-numbers="2-4|6-7">
+                    import numpy as np
+                    
+                    # Portfolio returns over the period
+                    returns = np.array([-0.01, 0.02, 0.005, -0.03, 0.01])
+                    
+                    # 99% VaR calculation (simplified)
+                    confidence_level = 0.99
+                    var_99 = np.percentile(returns, (1 - confidence_level) * 100)
+                    
+                    print(f"99% VaR: {var_99:.4f}")
+                </code></pre>
+                <aside class="notes">
+                    This snippet demonstrates the core logic behind our automated risk modeling. The lines 2-4 define the input data, and lines 6-7 show the statistical calculation of VaR. This process is crucial for regulatory compliance.
+                </aside>
+            </section>
+
+            <section>
+                <h2>🔢 Key Financial Equation: Black-Scholes Model</h2>
+                <p>The core valuation of European call options uses the **Black-Scholes-Merton** formula:</p>
+                $$C(S, t) = N(d_1) S - N(d_2) K e^{-r (T-t)}$$
+                <br>
+                <p>Where $d_1$ is defined as:</p>
+                $$d_1 = \frac{\ln(\frac{S}{K}) + (r + \frac{\sigma^2}{2})(T-t)}{\sigma \sqrt{T-t}}$$
+                <p class="fragment">This model is integral to our derivatives desk profitability calculations.</p>
+                <aside class="notes">
+                    This slide introduces the Black-Scholes formula, a fundamental tool in financial engineering. Focus on the fact that this complex model is executed millions of times daily by our trading systems.
+                </aside>
+            </section>
+
+        </div>
+    </div>
+    
+    <div id="contact-info">
+        Contact: **24f2005242@ds.study.iitm.ac.in**
+    </div>
+
+    <script src="https://unpkg.com/reveal.js@4.6.0/dist/reveal.js"></script>
+    <script src="https://unpkg.com/reveal.js@4.6.0/plugin/markdown/markdown.js"></script>
+    <script src="https://unpkg.com/reveal.js@4.6.0/plugin/highlight/highlight.js"></script>
+    <script src="https://unpkg.com/reveal.js@4.6.0/plugin/notes/notes.js"></script>
+    <script src="https://unpkg.com/reveal.js@4.6.0/plugin/math/math.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            slideNumber: 'c/t', // Current slide / Total slides
+            transition: 'slide',
+            center: true,
+            // Plugins used
+            plugins: [ RevealMarkdown, RevealHighlight, RevealNotes, RevealMath ]
+        });
+    </script>
+</body>
+</html>
